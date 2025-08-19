@@ -4,7 +4,7 @@ Este proyecto aborda el problema de la deserción de clientes (churn) mediante u
 
 ## Estructura del proyecto
 
-- `churn_pipeline_grid_results.ipynb`: Notebook principal que contiene todo el flujo de trabajo:
+- `modelos_telecomx.ipynb`: Notebook principal que contiene todo el flujo de trabajo:
 	- Carga y limpieza de datos
 	- Análisis exploratorio
 	- Selección y transformación de variables
@@ -15,7 +15,7 @@ Este proyecto aborda el problema de la deserción de clientes (churn) mediante u
 
 ## ¿Cómo usar este proyecto?
 
-1. Abre el notebook `churn_pipeline_grid_results.ipynb` en Jupyter Notebook o VS Code.
+1. Abre el notebook `modelos_telecomx.ipynb` en Jupyter Notebook o VS Code.
 2. Ejecuta las celdas en orden para reproducir el pipeline completo.
 3. Puedes modificar parámetros de los modelos o agregar nuevas etapas según tus necesidades.
 
